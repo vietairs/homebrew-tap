@@ -1,8 +1,8 @@
 class HvnAgentkit < Formula
   desc "hak (Hvn-AgentKit) — installer CLI for hvn-agentkit across coding CLIs"
   homepage "https://github.com/vietairs/hvn-cli"
-  url "https://github.com/vietairs/hvn-cli-dist/releases/download/v3.3.0/hak-v3.3.0-dist.tar.gz"
-  sha256 "e92c55308db01a9b01c76ee935e9e04b0a8efdc23798bbd6715da9bc066a7bd5"
+  url "https://github.com/vietairs/hvn-cli-dist/releases/download/v3.4.0/hak-v3.4.0-dist.tar.gz"
+  sha256 "4af6aa4639770b5dc9ef6ea82bd71de39fd9fb37a957819febbf314e65c798ef"
 
   # The install step only copies prebuilt files and writes two shell shims — nothing is
   # compiled. Without a bottle, Homebrew still treats installation as a build from source
@@ -12,8 +12,8 @@ class HvnAgentkit < Formula
   # The bottle is platform-independent: `:any` because the shims embed a Cellar path that
   # Homebrew rewrites from its @@HOMEBREW_CELLAR@@ placeholder at pour time.
   bottle do
-    root_url "https://github.com/vietairs/hvn-cli-dist/releases/download/v3.3.0"
-    sha256 cellar: :any, all: "3b6181a4a144c38d8411c2f9cf75052156dfc132e257b6907e8826ec13e9b5be"
+    root_url "https://github.com/vietairs/hvn-cli-dist/releases/download/v3.4.0"
+    sha256 cellar: :any, all: "bcad883cd1282e56a9dd1c19a8317801f6487839a3340a273cff5a536f7653bd"
   end
 
   # hak 2.0.0 raised its engine floor to Node >= 22. Homebrew's `node` formula is well past that,
